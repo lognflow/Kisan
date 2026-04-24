@@ -44,10 +44,6 @@ pip install -r requirements.txt
 python manage.py makemigrations
 python manage.py migrate
 
-# Seed mock data (Optional but recommended)
-python manage.py shell < populate_db.py
-python manage.py shell < populate_history.py
-
 # Start the server
 python manage.py runserver
 ```
