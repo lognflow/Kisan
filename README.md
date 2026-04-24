@@ -60,24 +60,6 @@ npm run dev
 ```
 The frontend will be running at `http://localhost:5173`.
 
-## 📁 Project Structure
-
-```text
-Kisan/
-├── backend/            # Django Project
-│   ├── config/         # Settings and root URLs
-│   ├── core/           # Schemes and Market data logic
-│   ├── marketplace/    # Product listings and media
-│   ├── users/          # Auth and Profiles
-│   └── media/          # Uploaded product images
-└── frontend/           # React App
-    ├── src/
-    │   ├── context/    # Auth state management
-    │   ├── pages/      # All main views
-    │   └── components/ # Reusable UI elements
-    └── public/
-        └── images/     # Assets and generated visuals
-```
 
 ## 📝 Usage
 1.  **Register/Login**: Start by creating an account. Choose your role (Farmer, Buyer, or Expert).
